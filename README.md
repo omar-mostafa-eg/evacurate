@@ -145,7 +145,7 @@ The full deck is in the repository at [deck/Evacurate-Exhibition-Deck.pdf](deck/
 
 ## Team
 
-Evacurate was built by Team 6, FANTIX · G14, Physics & Electronics, at the Faculty of Computers and Information Technology, Innovation University. I led the build and I keep the original repository at [Omar-Mohamad/Evacurate](https://github.com/Omar-Mohamad/Evacurate).
+Evacurate was built by Team 6, FANTIX · G14, Physics & Electronics, at the Faculty of Computers and Information Technology, Innovation University. I led the build. The original repository is Omar Mohamed's, at [Omar-Mohamad/Evacurate](https://github.com/Omar-Mohamad/Evacurate); this repository is my own documentation of the same project.
 
 | Member | Contribution |
 | :--- | :--- |
