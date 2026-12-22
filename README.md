@@ -8,6 +8,10 @@ Built for a Physics & Electronics course at the Faculty of Computers and Informa
 
 [Original repository](https://github.com/Omar-Mohamad/Evacurate) · [Tinkercad simulation](https://www.tinkercad.com/things/24eXI0Nyjd1-smart-emergency-exit-simulation?sharecode=QobTnE11ZpvVHIsty8xoRQfNblRxFRsoLzp6GKO8SU0) · [Exhibition deck](deck/Evacurate-Exhibition-Deck.pdf)
 
+<p align="center"><img src="assets/poster.png" alt="Evacurate A2 poster: overview, aim, architecture, hardware, firmware method, test results, future work and team on one page" width="620"></p>
+
+The poster above is the project on one page: architecture, hardware, firmware method, the six test results, and the team.
+
 The team's exhibition deck reports an alarm response of about **0.4 s**, **6 of 6** test scenarios passed, and **2 exits** that open automatically.
 
 ---
@@ -54,17 +58,11 @@ Clearing an alarm is deliberately awkward. Every sensor has to read clear for a 
 
 Two power sources, one common ground: the Arduino runs from USB, while the servos and the MQ-2 heaters run from a separate 5V/2A supply. That rail is what fixed the servo resets.
 
-### Build guide
+### Power and ground
 
-The team's printed wiring sheet, with both power sources and the single common ground drawn in:
+Two sources, one common ground. The Arduino runs from USB. The servos and the two MQ-2 heaters run from a separate 5V/2A supply, because two servos moving pull about 500 mA on top of the rest and the USB port cannot give it. Never feed 5 V back into the Arduino's 5V pin; the barrel jack takes 7-12 V only.
 
-![Wiring guide](assets/wiring-guide.png)
-
-Its input row carries fire buttons on `D12` and `D13` in place of the flame modules. The firmware in this repository reads the flame modules on `D2` and `D3` and does not read `D12` or `D13`; every other connection on the sheet matches the pin map above.
-
-The same sheet, step by step, as the team animated it (Arabic):
-
-![Wiring steps](assets/wiring-steps.gif)
+The MQ-2 and flame modules take 5 V from the Arduino. Each LED has its own 330 Ω resistor, and the four LEDs run as two pairs: green on `D5`, red on `D6`. The reset button sits between `A3` and `GND` with no resistor, using the internal pull-up. Every ground, the charger's included, meets at one point.
 
 ## Hardware
 
@@ -147,11 +145,11 @@ The full deck is in the repository at [deck/Evacurate-Exhibition-Deck.pdf](deck/
 
 ## Team
 
-Evacurate was built by Team 6, FANTIX · G14, Physics & Electronics, at the Faculty of Computers and Information Technology, Innovation University. I built this with Omar Mohamed, who led the build and keeps the original repository.
+Evacurate was built by Team 6, FANTIX · G14, Physics & Electronics, at the Faculty of Computers and Information Technology, Innovation University. I led the build and I keep the original repository at [Omar-Mohamad/Evacurate](https://github.com/Omar-Mohamad/Evacurate).
 
 | Member | Contribution |
 | :--- | :--- |
-| **Omar Mohamed Abdelkader Mohamed Mostafa** | Team lead. Maquette design and construction, door fabrication, component mounting, coordination. |
+| **Omar Mohamed Abdelkader Mohamed Mostafa** *(me)* | Team lead. Maquette design and construction, door fabrication, component mounting, coordination. |
 | **Omar Mohamed Abdelhakeem Wahba Neama** | Tinkercad simulation, `Evacurate.ino` firmware, BC547 driver and power rail design, hardware wiring. |
 | **Mazen Abd El Moaty Ibrahim Mohamed Mahmoud** | Maquette assembly, door hinge mechanics, wire routing. |
 | **Kareem Sameh Ahmed** | Functional testing, sensor threshold validation, scenario verification. |
@@ -170,6 +168,6 @@ Three things the team wanted to add and did not get to in this build:
 
 - Firmware, simulation and the original documentation: [Omar-Mohamad/Evacurate](https://github.com/Omar-Mohamad/Evacurate)
 - Circuit simulation: [Smart Emergency Exit Simulation on Tinkercad](https://www.tinkercad.com/things/24eXI0Nyjd1-smart-emergency-exit-simulation?sharecode=QobTnE11ZpvVHIsty8xoRQfNblRxFRsoLzp6GKO8SU0)
-- This repository: diagrams, wiring assets and the documentation above, assembled by Omar Mostafa.
+- This repository: the poster, the diagrams and the documentation above.
 
 > Educational hardware prototype built for a Physics & Electronics course. Not a certified life-safety appliance.
