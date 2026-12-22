@@ -14,6 +14,19 @@ The poster above is the project on one page: architecture, hardware, firmware me
 
 The team's exhibition deck reports an alarm response of about **0.4 s**, **6 of 6** test scenarios passed, and **2 exits** that open automatically.
 
+## The build
+
+![The electronics powered up on the bench](assets/build-lit.jpg)
+
+Powered up on the bench: the 16×2 LCD backlit, both servos wired in, the MQ-2 and flame modules on the breadboard, and the red LEDs glowing.
+
+| | |
+| :---: | :---: |
+| [<img src="assets/build-shell.jpg" alt="The maquette before the electronics">](assets/build-shell.jpg) | [<img src="assets/build-finished.jpg" alt="The finished two-room maquette">](assets/build-finished.jpg) |
+| The maquette before the electronics: two rooms built and the door openings cut. | The finished two-room maquette: both rooms with their doors, the Arduino and breadboard mounted at the back. |
+
+
+
 ---
 
 ## How it works
