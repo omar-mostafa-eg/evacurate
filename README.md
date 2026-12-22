@@ -21,7 +21,7 @@ The prototype answers in about **0.4 s**, passes **6 of 6** test scenarios, and 
 
 ## The build
 
-![The electronics powered up on the bench](assets/prototype-photo.jpg)
+![The real Evacurate prototype on a table: two white foam-board rooms with their doors, wiring and an Arduino on the table beside them, and the Evacurate project poster standing behind](assets/prototype-photo.jpg)
 
 Powered up on the bench: the 16×2 LCD backlit, both servos wired in, an MQ-2 and a flame module jumpered in beside the breadboard, and the red LEDs glowing.
 
