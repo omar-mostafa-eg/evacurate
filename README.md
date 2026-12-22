@@ -18,12 +18,12 @@ The prototype answers in about **0.4 s**, passes **6 of 6** test scenarios, and 
 
 ![The electronics powered up on the bench](assets/build-lit.jpg)
 
-Powered up on the bench: the 16×2 LCD backlit, both servos wired in, the MQ-2 and flame modules on the breadboard, and the red LEDs glowing.
+Powered up on the bench: the 16×2 LCD backlit, both servos wired in, an MQ-2 and a flame module jumpered in beside the breadboard, and the red LEDs glowing.
 
 | | |
 | :---: | :---: |
 | [<img src="assets/build-shell.jpg" alt="The maquette before the electronics">](assets/build-shell.jpg) | [<img src="assets/build-finished.jpg" alt="The finished two-room maquette">](assets/build-finished.jpg) |
-| The maquette before the electronics: two rooms built and the door openings cut. | The finished two-room maquette: both rooms with their doors, the Arduino and breadboard mounted at the back. |
+| The maquette before the electronics: two rooms built and the door openings cut. | The finished two-room maquette: both rooms with their doors, the Arduino and breadboard sitting at the back. |
 
 
 
@@ -45,9 +45,9 @@ Sensing turns into an alarm in three steps:
 
 ![State machine](assets/state-machine.svg)
 
-On boot the system is in warm-up: the MQ-2 heaters need 30 seconds to stabilise, so the doors stay open and the LCD reads `SENSORS WARMING`. A normal alarm during that window still fires.
+On boot the system is in warm-up: the MQ-2 heaters need 30 seconds to stabilise, so the doors stay open and the LCD reads `SENSORS WARMING`. Fire still alarms during that window; gas is deliberately ignored until the warm-up ends, because the readings cannot be trusted yet.
 
-Clearing an alarm is deliberately awkward. Every sensor has to read clear for a full second, and then the reset button has to be held for a second more. Nothing clears by itself, and a bumped button does nothing.
+Clearing an alarm is deliberately awkward. Both gas readings have to sit at or below 400 for a full second while the reset button is held for a second, and both flame inputs have to read clear at the moment the hold completes. The two timers run side by side, so the quickest clear is about one second. Nothing clears by itself, and a bumped button does nothing.
 
 ## Wiring
 
@@ -75,7 +75,7 @@ Two power sources, one common ground: the Arduino runs from USB, while the servo
 
 Two sources, one common ground. The Arduino runs from USB. The servos and the two MQ-2 heaters run from a separate 5V/2A supply, because two servos moving pull about 500 mA on top of the rest and the USB port cannot give it. Never feed 5 V back into the Arduino's 5V pin; the barrel jack takes 7-12 V only.
 
-The MQ-2 and flame modules take 5 V from the Arduino. Each LED has its own 330 Ω resistor, and the four LEDs run as two pairs: green on `D5`, red on `D6`. The reset button sits between `A3` and `GND` with no resistor, using the internal pull-up. Every ground, the charger's included, meets at one point.
+The flame modules, LCD, LEDs and buzzer take 5 V from the Arduino; only the two MQ-2 heaters sit on the external rail. Each LED has its own 330 Ω resistor, and the four LEDs run as two pairs: green on `D5`, red on `D6`. The reset button sits between `A3` and `GND` with no resistor, using the internal pull-up. Every ground, the charger's included, meets at one point.
 
 ## Hardware
 
@@ -104,13 +104,13 @@ The MQ-2 and flame modules take 5 V from the Arduino. Each LED has its own 330 �
 | Gas threshold | ADC above 400, 3 consecutive reads |
 | Flame confirmation | 2 consecutive `HIGH` reads |
 | Sensor warm-up | 30 s, doors held open |
-| Reset | 1 s hold, after 1 s of clear readings |
+| Reset | 1 s hold while both gas readings stay clear for 1 s |
 | Door angles | 0° closed, 90° open |
 | Buzzer, fire | 200 ms on / 200 ms off |
 | Buzzer, gas | 400 ms on / 600 ms off |
 | EEPROM | Room 1 at `0x00`, Room 2 at `0x01`, signature `0xA5` at `0x02` |
 
-The LCD has four states: `SYSTEM STATUS` on boot, `SENSORS WARMING` for the first 30 seconds, then `FIRE - EVACUATE` or `GAS - EVACUATE`. The second line always shows both rooms, as in `R1:SAFE R2:GAS`.
+The LCD has four states: `SYSTEM STATUS`, `SENSORS WARMING`, `FIRE - EVACUATE` and `GAS - EVACUATE`. Boot shows `SMART EMERGENCY` / `EXIT STARTING`, then `SENSORS WARMING` for the first 30 seconds, and after that it settles on `SYSTEM STATUS` unless an alarm is latched. The second line shows both rooms, as in `R1:SAFE R2:GAS`.
 
 Libraries: `LiquidCrystal_I2C` from the Arduino library manager. `Wire`, `Servo` and `EEPROM` ship with the AVR core.
 
@@ -138,7 +138,7 @@ Six scenarios, all six passed:
 
 ## The simulation
 
-The circuit was built and debugged in Tinkercad before it was wired for real. The LCD there reads `ROOM 1: SAFE` and `ROOM 2: SAFE`:
+The circuit was built and debugged in Tinkercad before it was wired for real. The LCD in that shot is from an earlier version of the sketch, and it reads `ROOM 1: SAFE` and `ROOM 2: SAFE`:
 
 ![Tinkercad build](assets/tinkercad-build.png)
 
