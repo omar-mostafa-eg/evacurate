@@ -1,4 +1,9 @@
-<p align="center"><img src="assets/banner.svg" alt="Evacurate — smart emergency exit system" width="100%"></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img src="assets/header-light.svg" width="100%" alt="Evacurate — a two-room emergency exit system by Omar Mostafa">
+  </picture>
+</p>
 
 **An alarm tells people something is wrong. This one also gets them out.**
 
