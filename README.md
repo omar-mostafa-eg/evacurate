@@ -6,13 +6,13 @@ Evacurate is a two-room emergency evacuation prototype. An Arduino Uno watches e
 
 Built for a Physics & Electronics course at the Faculty of Computers and Information Technology, Innovation University. Team 6 · FANTIX · G14.
 
-[Original repository](https://github.com/Omar-Mohamad/Evacurate) · [Tinkercad simulation](https://www.tinkercad.com/things/24eXI0Nyjd1-smart-emergency-exit-simulation?sharecode=QobTnE11ZpvVHIsty8xoRQfNblRxFRsoLzp6GKO8SU0) · [Exhibition deck](deck/Evacurate-Exhibition-Deck.pdf)
+[Original repository](https://github.com/Omar-Mohamad/Evacurate) · [Tinkercad simulation](https://www.tinkercad.com/things/24eXI0Nyjd1-smart-emergency-exit-simulation?sharecode=QobTnE11ZpvVHIsty8xoRQfNblRxFRsoLzp6GKO8SU0)
 
 <p align="center"><img src="assets/poster.png" alt="Evacurate A2 poster: overview, aim, architecture, hardware, firmware method, test results, future work and team on one page" width="620"></p>
 
 The poster above is the project on one page: architecture, hardware, firmware method, the six test results, and the team.
 
-The team's exhibition deck reports an alarm response of about **0.4 s**, **6 of 6** test scenarios passed, and **2 exits** that open automatically.
+The prototype answers in about **0.4 s**, passes **6 of 6** test scenarios, and opens **2 exits** automatically.
 
 ## The build
 
@@ -125,7 +125,7 @@ Four decisions the team made so the prototype fails towards open, not shut:
 
 ## Test results
 
-Six scenarios, all six passed, as reported in the team's exhibition deck:
+Six scenarios, all six passed:
 
 | Scenario | Result |
 | :--- | :--- |
@@ -143,18 +143,6 @@ The circuit was built and debugged in Tinkercad before it was wired for real. Th
 ![Tinkercad build](assets/tinkercad-build.png)
 
 [Open the simulation](https://www.tinkercad.com/things/24eXI0Nyjd1-smart-emergency-exit-simulation?sharecode=QobTnE11ZpvVHIsty8xoRQfNblRxFRsoLzp6GKO8SU0)
-
-## From the exhibition deck
-
-The ten-page deck the team presented. Architecture, firmware method, fail-safe design and results:
-
-| | |
-| :---: | :---: |
-| [<img src="assets/deck/01.png" alt="Cover">](assets/deck/01.png) | [<img src="assets/deck/04.png" alt="System architecture">](assets/deck/04.png) |
-| [<img src="assets/deck/05.png" alt="Hardware">](assets/deck/05.png) | [<img src="assets/deck/06.png" alt="Methods and firmware">](assets/deck/06.png) |
-| [<img src="assets/deck/07.png" alt="Fail-safe design">](assets/deck/07.png) | [<img src="assets/deck/08.png" alt="Testing and results">](assets/deck/08.png) |
-
-The full deck is in the repository at [deck/Evacurate-Exhibition-Deck.pdf](deck/Evacurate-Exhibition-Deck.pdf).
 
 ## Team
 
