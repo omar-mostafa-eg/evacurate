@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Evacurate - A two-room emergency exit that answers in 0.4 seconds">
 <title>Evacurate - A two-room emergency exit that answers in 0.4 seconds</title>
 <style>
-  .eyebrow{font-family:'SFMono-Regular',ui-monospace,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace;font-size:15px;letter-spacing:3.6px;fill:#FF4A17}
+  .eyebrow{font-family:'SFMono-Regular',ui-monospace,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace;font-size:15px;letter-spacing:3.6px;fill:#FF6A3C}
   .name{font-family:Georgia,'Iowan Old Style','Palatino Linotype','Times New Roman','Charter',C059,serif;font-size:100px;letter-spacing:-1.6px;fill:#F3F6FA}
   .role{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-size:25px;letter-spacing:.2px;fill:#8E97A4}
   .meta{font-family:'SFMono-Regular',ui-monospace,Menlo,Consolas,'Liberation Mono','DejaVu Sans Mono',monospace;font-size:13px;letter-spacing:2.6px;fill:#59616E}
@@ -22,18 +22,18 @@
 </style>
 <defs>
   <radialGradient id="glow" cx="16%" cy="8%" r="72%">
-    <stop offset="0" stop-color="#3BE3D0" stop-opacity=".045"/>
-    <stop offset="1" stop-color="#3BE3D0" stop-opacity="0"/>
+    <stop offset="0" stop-color="#FF6A3C" stop-opacity=".045"/>
+    <stop offset="1" stop-color="#FF6A3C" stop-opacity="0"/>
   </radialGradient>
   <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#3BE3D0" stop-opacity="0"/>
-    <stop offset=".5" stop-color="#3BE3D0" stop-opacity=".38"/>
-    <stop offset="1" stop-color="#3BE3D0" stop-opacity="0"/>
+    <stop offset="0" stop-color="#FF6A3C" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#FF6A3C" stop-opacity=".38"/>
+    <stop offset="1" stop-color="#FF6A3C" stop-opacity="0"/>
   </linearGradient>
   <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#3BE3D0" stop-opacity="0"/>
-    <stop offset=".5" stop-color="#FF4A17" stop-opacity=".75"/>
-    <stop offset="1" stop-color="#3BE3D0" stop-opacity="0"/>
+    <stop offset="0" stop-color="#FF6A3C" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#FF6A3C" stop-opacity=".75"/>
+    <stop offset="1" stop-color="#FF6A3C" stop-opacity="0"/>
   </linearGradient>
   <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
     <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity=".05" stroke-width="1"/>
@@ -50,23 +50,23 @@
 <text x="80" y="104" class="eyebrow">OMAR MOSTAFA · ENGINEERING</text>
 <text x="80" y="198" class="name">Evacurate</text>
 <g mask="url(#nameMask)"><rect class="sheen" x="80" y="108" width="200" height="112" fill="url(#sheen)"/></g>
-<line x1="82" y1="238" x2="700" y2="238" stroke="#FF4A17" stroke-width="1" opacity=".85"/>
-<circle cx="82" cy="238" r="3.5" fill="#FF4A17"/>
+<line x1="82" y1="238" x2="700" y2="238" stroke="#FF6A3C" stroke-width="1.4" opacity=".95"/>
+<circle cx="82" cy="238" r="3.5" fill="#FF6A3C"/>
 <text x="80" y="286" class="role">A two-room emergency exit that answers in 0.4 seconds</text>
 <text x="80" y="336" class="meta">ARDUINO UNO · 6 OF 6 TESTS PASS · 2 EXITS</text>
 <line x1="786" y1="60" x2="786" y2="360" stroke="#1E242D" stroke-width="1"/>
-<text x="770" y="66" class="meta" font-size="10" letter-spacing="2.4" text-anchor="end" fill="#FF4A17" transform="rotate(-90 770 66)">FIG. 02</text>
+<text x="770" y="66" class="meta" font-size="10" letter-spacing="2.4" text-anchor="end" fill="#FF6A3C" transform="rotate(-90 770 66)">FIG. 02</text>
 <g transform="translate(1010 210) scale(1.0)">
-  <circle r="150" fill="none" stroke="#FF4A17" stroke-width="1" opacity=".42"/>
-  <g class="spin-slow"><circle r="150" fill="none" stroke="#FF4A17" stroke-width="1" stroke-dasharray="1 11" stroke-linecap="round" opacity=".75"/></g>
-  <g class="spin-rev"><circle r="112" fill="none" stroke="#FF4A17" stroke-width="1" stroke-dasharray="26 12" opacity=".5"/></g>
-  <g class="arc"><path d="M 0 -112 A 112 112 0 0 1 97 -56" fill="none" stroke="#FF4A17" stroke-width="2.5" stroke-linecap="round"/></g>
+  <circle r="150" fill="none" stroke="#FF6A3C" stroke-width="1" opacity=".62"/>
+  <g class="spin-slow"><circle r="150" fill="none" stroke="#FF6A3C" stroke-width="1" stroke-dasharray="1 11" stroke-linecap="round" opacity=".75"/></g>
+  <g class="spin-rev"><circle r="112" fill="none" stroke="#FF6A3C" stroke-width="1" stroke-dasharray="26 12" opacity=".5"/></g>
+  <g class="arc"><path d="M 0 -112 A 112 112 0 0 1 97 -56" fill="none" stroke="#FF6A3C" stroke-width="2.5" stroke-linecap="round"/></g>
   
-  <circle r="74" fill="none" stroke="#FF4A17" stroke-width="1" opacity=".55"/>
-  <text x="0" y="13" text-anchor="middle" class="mono" font-size="30" letter-spacing="4" fill="#FF4A17">EV</text>
-  <circle class="pulse" cx="150" cy="0" r="4" fill="#FF4A17" opacity=".55"/>
-  <circle class="pulse2" cx="-78" cy="-96" r="3" fill="#FF4A17" opacity=".55"/>
-  <circle class="pulse3" cx="-78" cy="96" r="3" fill="#FF4A17" opacity=".55"/>
+  <circle r="74" fill="none" stroke="#FF6A3C" stroke-width="1" opacity=".72"/>
+  <text x="0" y="13" text-anchor="middle" class="mono" font-size="30" letter-spacing="4" fill="#FF6A3C">EV</text>
+  <circle class="pulse" cx="150" cy="0" r="4" fill="#FF6A3C" opacity=".72"/>
+  <circle class="pulse2" cx="-78" cy="-96" r="3" fill="#FF6A3C" opacity=".72"/>
+  <circle class="pulse3" cx="-78" cy="96" r="3" fill="#FF6A3C" opacity=".72"/>
 </g>
 <line x1="80" y1="386" x2="1120" y2="386" stroke="#1E242D" stroke-width="1"/>
 <g stroke="#59616E" stroke-width="1" opacity=".5">
