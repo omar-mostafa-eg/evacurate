@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="940" viewBox="0 0 1200 940" role="img" aria-label="Wiring map: two rooms of sensors and doors around an Arduino Uno, with the dual power rails">
+  <defs>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.4" cy="1.4" r="1.4" fill="#FFFFFF" fill-opacity="0.045"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#6E6E78"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#35D07F"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="940" fill="#0A0A0C"/>
+  <rect width="1200" height="940" fill="url(#dots)"/>
+  <text x="56" y="58" fill="#F2F2F5" font-size="19" font-weight="700" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Wiring map</text>
+  <text x="56" y="82" fill="#7E7E8A" font-size="12.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Every signal wire, its pin, and the two rails that feed the build</text>
+  <text x="760" y="52" fill="#FFB020" font-size="11" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">sensor</text>
+  <line x1="820" y1="48" x2="852" y2="48" stroke="#FFB020" stroke-width="2"/>
+  <text x="864" y="52" fill="#35D07F" font-size="11" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">output</text>
+  <line x1="922" y1="48" x2="954" y2="48" stroke="#35D07F" stroke-width="2"/>
+  <text x="966" y="52" fill="#4C8DFF" font-size="11" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">I2C</text>
+  <line x1="1000" y1="48" x2="1032" y2="48" stroke="#4C8DFF" stroke-width="2"/>
+  <text x="1044" y="52" fill="#8A8A96" font-size="11" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">power</text>
+  <line x1="1096" y1="48" x2="1128" y2="48" stroke="#8A8A96" stroke-width="2" stroke-dasharray="4 4"/>
+  <rect x="56" y="104" width="286" height="292" rx="14" fill="none" stroke="#2E2E38" stroke-width="1.2" stroke-dasharray="6 6"/>
+  <text x="76" y="132" fill="#6E6E78" font-size="11.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="1.6">ROOM 1</text>
+  <rect x="858" y="104" width="286" height="292" rx="14" fill="none" stroke="#2E2E38" stroke-width="1.2" stroke-dasharray="6 6"/>
+  <text x="878" y="132" fill="#6E6E78" font-size="11.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="1.6">ROOM 2</text>
+  <rect x="76" y="148" width="246" height="66" rx="10" fill="#15151B" stroke="#FFB020" stroke-width="1.3"/>
+  <text x="92" y="174" fill="#FFB020" font-size="12.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="1.2">MQ-2 GAS</text>
+  <text x="92" y="196" fill="#8A8A96" font-size="11.5" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">AO → A0 · heater on 5 V/2A</text>
+  <rect x="76" y="232" width="246" height="66" rx="10" fill="#15151B" stroke="#FF4A17" stroke-width="1.3"/>
+  <text x="92" y="258" fill="#FF4A17" font-size="12.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="1.2">IR FLAME</text>
+  <text x="92" y="280" fill="#8A8A96" font-size="11.5" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">D0 → D2 · VCC 5 V</text>
+  <rect x="76" y="316" width="246" height="62" rx="10" fill="#15151B" stroke="#35D07F" stroke-width="1.3"/>
+  <text x="92" y="342" fill="#35D07F" font-size="12.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="1.2">EXIT DOOR A</text>
+  <text x="92" y="364" fill="#8A8A96" font-size="11.5" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">SG90 · signal D9</text>
+  <rect x="878" y="148" width="246" height="66" rx="10" fill="#15151B" stroke="#FFB020" stroke-width="1.3"/>
+  <text x="894" y="174" fill="#FFB020" font-size="12.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="1.2">MQ-2 GAS</text>
+  <text x="894" y="196" fill="#8A8A96" font-size="11.5" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">AO → A1 · heater on 5 V/2A</text>
+  <rect x="878" y="232" width="246" height="66" rx="10" fill="#15151B" stroke="#FF4A17" stroke-width="1.3"/>
+  <text x="894" y="258" fill="#FF4A17" font-size="12.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="1.2">IR FLAME</text>
+  <text x="894" y="280" fill="#8A8A96" font-size="11.5" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">D0 → D3 · VCC 5 V</text>
+  <rect x="878" y="316" width="246" height="62" rx="10" fill="#15151B" stroke="#35D07F" stroke-width="1.3"/>
+  <text x="894" y="342" fill="#35D07F" font-size="12.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="1.2">EXIT DOOR B</text>
+  <text x="894" y="364" fill="#8A8A96" font-size="11.5" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">SG90 · signal D10</text>
+  <rect x="460" y="150" width="280" height="396" rx="10" fill="#101014" stroke="#35D07F" stroke-width="1.3"/>
+  <text x="480" y="182" fill="#35D07F" font-size="12" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="1.4">ARDUINO UNO R3</text>
+  <text x="480" y="206" fill="#8A8A96" font-size="11.5" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">USB 5 V · common GND</text>
+  <text x="468" y="240" fill="#E8E8EE" font-size="11.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">A0</text>
+  <circle cx="454" cy="236" r="3" fill="#6E6E78"/>
+  <text x="468" y="274" fill="#E8E8EE" font-size="11.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">D2</text>
+  <circle cx="454" cy="270" r="3" fill="#6E6E78"/>
+  <text x="468" y="342" fill="#E8E8EE" font-size="11.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">D9</text>
+  <circle cx="454" cy="338" r="3" fill="#6E6E78"/>
+  <text x="732" y="240" fill="#E8E8EE" font-size="11.5" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">A1</text>
+  <circle cx="746" cy="236" r="3" fill="#6E6E78"/>
+  <text x="732" y="274" fill="#E8E8EE" font-size="11.5" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">D3</text>
+  <circle cx="746" cy="270" r="3" fill="#6E6E78"/>
+  <text x="732" y="342" fill="#E8E8EE" font-size="11.5" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">D10</text>
+  <circle cx="746" cy="338" r="3" fill="#6E6E78"/>
+  <text x="600" y="300" fill="#8A8A96" font-size="11.5" font-weight="400" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">poll 200 ms</text>
+  <text x="600" y="322" fill="#8A8A96" font-size="11.5" font-weight="400" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">priority FIRE > GAS</text>
+  <text x="600" y="470" fill="#C8F751" font-size="11.5" font-weight="400" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">EEPROM latch 0xA5</text>
+  <text x="600" y="492" fill="#6E6E78" font-size="11" font-weight="400" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">survives power loss</text>
+  <text x="600" y="522" fill="#8A8A96" font-size="11.5" font-weight="400" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">A3 reset · A4 SDA · A5 SCL</text>
+  <path d="M 322 181 L 392 181 L 392 236 L 460 236" fill="none" stroke="#FFB020" stroke-width="1.4" marker-end="url(#arrow)"/>
+  <path d="M 322 265 L 392 265 L 392 270 L 460 270" fill="none" stroke="#FF4A17" stroke-width="1.4" marker-end="url(#arrow)"/>
+  <path d="M 322 347 L 400 347 L 400 338 L 460 338" fill="none" stroke="#35D07F" stroke-width="1.4" marker-end="url(#arrow)"/>
+  <path d="M 878 181 L 808 181 L 808 236 L 740 236" fill="none" stroke="#FFB020" stroke-width="1.4" marker-end="url(#arrow)"/>
+  <path d="M 878 265 L 808 265 L 808 270 L 740 270" fill="none" stroke="#FF4A17" stroke-width="1.4" marker-end="url(#arrow)"/>
+  <path d="M 878 347 L 800 347 L 800 338 L 740 338" fill="none" stroke="#35D07F" stroke-width="1.4" marker-end="url(#arrow)"/>
+  <rect x="56" y="596" width="250" height="88" rx="10" fill="#15151B" stroke="#35D07F" stroke-width="1.3"/>
+  <text x="72" y="622" fill="#35D07F" font-size="12.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="1.2">STATUS LEDs</text>
+  <text x="72" y="644" fill="#8A8A96" font-size="11.5" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">green ×2 D5 · red ×2 D6 · 330 Ω each</text>
+  <rect x="330" y="596" width="250" height="88" rx="10" fill="#15151B" stroke="#FF4A17" stroke-width="1.3"/>
+  <text x="346" y="622" fill="#FF4A17" font-size="12.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="1.2">BUZZER</text>
+  <text x="346" y="644" fill="#8A8A96" font-size="11.5" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">D8 → 1 kΩ → BC547 → buzzer</text>
+  <rect x="604" y="596" width="246" height="88" rx="10" fill="#15151B" stroke="#4C8DFF" stroke-width="1.3"/>
+  <text x="620" y="622" fill="#4C8DFF" font-size="12.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="1.2">LCD 16×2 I2C</text>
+  <text x="620" y="644" fill="#8A8A96" font-size="11.5" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">SDA A4 · SCL A5 · 0x27</text>
+  <rect x="874" y="596" width="250" height="88" rx="10" fill="#15151B" stroke="#4C8DFF" stroke-width="1.3"/>
+  <text x="890" y="622" fill="#4C8DFF" font-size="12.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="1.2">RESET BUTTON</text>
+  <text x="890" y="644" fill="#8A8A96" font-size="11.5" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">A3 ↔ GND · INPUT_PULLUP</text>
+  <path d="M 181 596 L 181 578 L 520 578 L 520 546" fill="none" stroke="#35D07F" stroke-width="1.4" marker-end="url(#arrow)"/>
+  <path d="M 455 596 L 455 578 L 560 578 L 560 546" fill="none" stroke="#FF4A17" stroke-width="1.4" marker-end="url(#arrow)"/>
+  <path d="M 727 596 L 727 570 L 640 570 L 640 546" fill="none" stroke="#4C8DFF" stroke-width="1.4" marker-end="url(#arrow)"/>
+  <path d="M 999 596 L 999 566 L 700 566 L 700 546" fill="none" stroke="#4C8DFF" stroke-width="1.4" marker-end="url(#arrow)"/>
+  <rect x="56" y="730" width="340" height="96" rx="10" fill="#101014" stroke="#8A8A96" stroke-width="1.3" stroke-dasharray="5 5"/>
+  <text x="76" y="762" fill="#8A8A96" font-size="11.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="1.4">USB 5 V RAIL</text>
+  <text x="76" y="786" fill="#C7C7D0" font-size="11.5" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Arduino board, IR flame sensors,</text>
+  <text x="76" y="804" fill="#C7C7D0" font-size="11.5" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">LCD, LEDs, buzzer</text>
+  <rect x="430" y="730" width="340" height="96" rx="10" fill="#101014" stroke="#FFB020" stroke-width="1.3" stroke-dasharray="5 5"/>
+  <text x="450" y="762" fill="#FFB020" font-size="11.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="1.4">EXTERNAL 5 V / 2 A</text>
+  <text x="450" y="786" fill="#C7C7D0" font-size="11.5" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">both SG90 servos and both</text>
+  <text x="450" y="804" fill="#C7C7D0" font-size="11.5" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">MQ-2 heaters</text>
+  <rect x="804" y="730" width="340" height="96" rx="10" fill="#101014" stroke="#8A8A96" stroke-width="1.3" stroke-dasharray="5 5"/>
+  <text x="824" y="762" fill="#8A8A96" font-size="11.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="1.4">COMMON GROUND</text>
+  <text x="824" y="786" fill="#C7C7D0" font-size="11.5" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">external supply GND tied to the</text>
+  <text x="824" y="804" fill="#C7C7D0" font-size="11.5" font-weight="400" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Arduino GND on the breadboard</text>
+  <text x="56" y="878" fill="#6E6E78" font-size="11" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Both IR modules are read on their digital D0 output: HIGH means fire, LOW means clear. The MQ-2 boards are read on AO.</text>
+  <text x="56" y="900" fill="#6E6E78" font-size="11" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Doors rest at 0° and swing to 90° open; they open for any alarm and for the 30 s warm-up.</text>
+  <text x="56" y="922" fill="#4A4A56" font-size="11" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">VCC and GND stubs are left off this map: every module's VCC goes to its rail, and every GND to the common ground.</text>
+</svg>

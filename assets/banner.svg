@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Evacurate - smart emergency exit system: two rooms, two sensor pairs, two automated doors">
+  <defs>
+    <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="420">
+      <stop offset="0" stop-color="#0A0A0C"/>
+      <stop offset="0.55" stop-color="#0B0B0E"/>
+      <stop offset="1" stop-color="#14100E"/>
+    </linearGradient>
+    <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="1000" cy="210" r="430">
+      <stop offset="0" stop-color="#FF4A17" stop-opacity="0.22"/>
+      <stop offset="0.6" stop-color="#FF4A17" stop-opacity="0.05"/>
+      <stop offset="1" stop-color="#FF4A17" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.4" cy="1.4" r="1.4" fill="#FFFFFF" fill-opacity="0.055"/>
+    </pattern>
+    <linearGradient id="edge" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0">
+      <stop offset="0" stop-color="#FF4A17" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FF4A17" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#FF4A17" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hair" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="420">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#dots)"/>
+  <rect width="1200" height="420" fill="url(#glow)"/>
+
+  <!-- floor plan -->
+  <g>
+    <rect x="760" y="118" width="160" height="182" rx="10" fill="#101014" stroke="#2E2E38" stroke-width="1.4"/>
+    <rect x="962" y="118" width="160" height="182" rx="10" fill="#101014" stroke="#2E2E38" stroke-width="1.4"/>
+    <text x="776" y="144" fill="#6E6E78" font-size="10.5" letter-spacing="1.6" font-family="ui-monospace, Menlo, monospace">ROOM 1</text>
+    <text x="978" y="144" fill="#6E6E78" font-size="10.5" letter-spacing="1.6" font-family="ui-monospace, Menlo, monospace">ROOM 2</text>
+
+    <g font-family="ui-monospace, Menlo, monospace" font-size="9" fill="#6E6E78">
+      <circle cx="792" cy="182" r="5" fill="#FF4A17"/>
+      <path d="M792 168 l 4 -9 M805 174 l 8 -6 M779 174 l -8 -6" stroke="#FF4A17" stroke-width="1.3" stroke-opacity="0.75"/>
+      <text x="776" y="206">IR</text>
+
+      <circle cx="882" cy="182" r="5" fill="#FFB020"/>
+      <path d="M894 178 q 7 4 0 8 M901 174 q 10 8 0 16" stroke="#FFB020" stroke-width="1.2" fill="none" stroke-opacity="0.7"/>
+      <text x="868" y="206">MQ-2</text>
+
+      <circle cx="994" cy="182" r="5" fill="#FF4A17"/>
+      <path d="M994 168 l 4 -9 M1007 174 l 8 -6 M981 174 l -8 -6" stroke="#FF4A17" stroke-width="1.3" stroke-opacity="0.75"/>
+      <text x="978" y="206">IR</text>
+
+      <circle cx="1084" cy="182" r="5" fill="#FFB020"/>
+      <path d="M1096 178 q 7 4 0 8 M1103 174 q 10 8 0 16" stroke="#FFB020" stroke-width="1.2" fill="none" stroke-opacity="0.7"/>
+      <text x="1070" y="206">MQ-2</text>
+    </g>
+
+    <!-- doors: hinge, open leaf, swing arc -->
+    <g stroke="#35D07F" stroke-width="1.5" fill="none" stroke-linecap="round">
+      <path d="M812 300 h 56" stroke="#0A0A0C" stroke-width="4"/>
+      <path d="M812 300 l 40 40" stroke-opacity="0.95"/>
+      <path d="M868 300 A 56 56 0 0 0 852 340" stroke-opacity="0.30" stroke-dasharray="4 5"/>
+      <path d="M1014 300 h 56" stroke="#0A0A0C" stroke-width="4"/>
+      <path d="M1014 300 l 40 40" stroke-opacity="0.95"/>
+      <path d="M1070 300 A 56 56 0 0 0 1054 340" stroke-opacity="0.30" stroke-dasharray="4 5"/>
+    </g>
+    <text x="816" y="286" fill="#35D07F" font-size="9.5" letter-spacing="1.4" font-family="ui-monospace, Menlo, monospace">EXIT A</text>
+    <text x="1018" y="286" fill="#35D07F" font-size="9.5" letter-spacing="1.4" font-family="ui-monospace, Menlo, monospace">EXIT B</text>
+
+    <!-- corridor -->
+    <path d="M812 384 H 1070" stroke="#2E2E38" stroke-width="1.2" stroke-dasharray="3 6"/>
+    <g fill="#35D07F" fill-opacity="0.85">
+      <path d="M816 374 h 16 v -5 l 10 8 l -10 8 v -5 h -16 z"/>
+      <path d="M1018 374 h 16 v -5 l 10 8 l -10 8 v -5 h -16 z"/>
+    </g>
+  </g>
+
+  <line x1="700" y1="96" x2="700" y2="380" stroke="url(#hair)" stroke-width="1"/>
+
+  <text x="72" y="150" fill="#FF4A17" font-size="12.5" letter-spacing="3.4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">TEAM 6 · FANTIX · G14 · PHYSICS &amp; ELECTRONICS</text>
+
+  <text x="70" y="240" fill="#FFFFFF" font-size="76" font-weight="700" letter-spacing="-1.8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Evacurate</text>
+  <text x="72" y="284" fill="#C7C7D0" font-size="21" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Smart emergency exit system</text>
+
+  <rect x="72" y="308" width="68" height="3" rx="1.5" fill="#FF4A17"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    <rect x="72" y="336" width="132" height="26" rx="13" fill="none" stroke="#2E2E38"/>
+    <text x="88" y="353" fill="#8A8A96">ARDUINO UNO</text>
+    <rect x="214" y="336" width="96" height="26" rx="13" fill="none" stroke="#2E2E38"/>
+    <text x="230" y="353" fill="#8A8A96">2 ROOMS</text>
+    <rect x="320" y="336" width="96" height="26" rx="13" fill="none" stroke="#2E2E38"/>
+    <text x="336" y="353" fill="#8A8A96">2 DOORS</text>
+  </g>
+
+  <rect x="0" y="419" width="1200" height="1" fill="url(#edge)"/>
+</svg>
