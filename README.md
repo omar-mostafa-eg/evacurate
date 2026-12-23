@@ -25,10 +25,10 @@ The prototype answers in about **0.4 s**, passes **6 of 6** test scenarios, and 
 
 Powered up on the bench: the 16×2 LCD backlit, both servos wired in, an MQ-2 and a flame module jumpered in beside the breadboard, and the red LEDs glowing.
 
-| | | |
-| :---: | :---: | :---: |
-| [<img src="assets/build-shell.jpg" alt="The maquette before the electronics">](assets/build-shell.jpg) | [<img src="assets/build-finished.jpg" alt="The finished two-room maquette">](assets/build-finished.jpg) | [<img src="assets/prototype-photo.jpg" alt="The real finished prototype on a table: two white foam-board rooms with their doors, wiring and an Arduino beside them, and the Evacurate project poster standing behind">](assets/prototype-photo.jpg) |
-| The maquette before the electronics: two rooms built and the door openings cut. | The finished two-room maquette: both rooms with their doors, the Arduino and breadboard sitting at the back. | The real prototype, finished: the two rooms on the table with their doors and wiring, the electronics laid out beside the house, and the project poster behind. |
+| | |
+| :---: | :---: |
+| [<img src="assets/build-shell.jpg" alt="The maquette before the electronics">](assets/build-shell.jpg) | [<img src="assets/prototype-photo.jpg" alt="The real finished prototype on a table: two white foam-board rooms with their doors, wiring and an Arduino beside them, and the Evacurate project poster standing behind">](assets/prototype-photo.jpg) |
+| The maquette before the electronics: two rooms built and the door openings cut. | The real prototype, finished: the two rooms on the table with their doors and wiring, the electronics laid out beside the house, and the project poster behind. |
 
 
 
